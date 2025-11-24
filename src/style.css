@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme base {
+  --color-primary: #0c332c;
+  --color-mat-white: var(--color-slate-100);
+  --color-mat-green: var(--color-emerald-900);
+  --color-math-green-light: var(--color-emerald-300);
+}
